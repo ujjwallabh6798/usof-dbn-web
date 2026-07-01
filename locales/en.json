@@ -1,0 +1,229 @@
+{
+  "common": {
+    "skipToMain": "Skip to Main Content",
+    "governmentOfIndia": "Government of India",
+    "search": "Search DBN Portal...",
+    "lastUpdated": "Portal Last Updated:",
+    "viewAll": "View All",
+    "viewAllSchemes": "View All Schemes",
+    "browseAllDocuments": "Browse All Documents",
+    "viewAllUserPersonas": "View All User Personas",
+    "exploreAllLinks": "Explore All Links",
+    "ongoing": "ONGOING"
+  },
+  "header": {
+    "screenReaderAccess": "Screen Reader Access",
+    "nav": {
+      "home": "Home",
+      "aboutDbn": "About DBN",
+      "schemesProjects": "Schemes & Projects",
+      "financialsAnalytics": "Financials & Analytics",
+      "resources": "Resources",
+      "initiatives": "Initiatives"
+    },
+    "aboutDbnDropdown": {
+      "introduction": "Introduction",
+      "knowYourMinister": "Know Your Minister",
+      "actRules": "Act & Rules",
+      "whosWho": "Who's Who",
+      "listOfAdministrators": "List of Administrators"
+    },
+    "schemesDropdown": {
+      "ongoingSchemes": "On Going Schemes",
+      "completedProjects": "Completed Projects"
+    },
+    "financialsDropdown": {
+      "fundUtilised": "Fund Utilised",
+      "fundDashboard": "Fund Dashboard"
+    },
+    "resourcesDropdown": {
+      "parliamentQuestions": "Parliament Questions",
+      "faqs": "FAQs",
+      "rti": "RTI Info",
+      "mediaGallery": "Media Gallery",
+      "pressReleases": "Press Releases",
+      "dbnMobileApp": "DBN Mobile App",
+      "requestFtth": "Request for FTTH"
+    },
+    "initiativesDropdown": {
+      "ttdf": "TTDF",
+      "ekPedMaaKeNaam": "Ek Ped Maa Ke Naam",
+      "feedbackPortal": "Feedback Portal"
+    }
+  },
+  "hero": {
+    "title1": "Connecting Every Village, Empowering Every Citizen",
+    "description1": "Building a digitally connected and inclusive India through the robust middle-mile Optical Fibre Cable (OFC) network across rural sectors.",
+    "title2": "Stronger Networks, Resilient Digital Bharat",
+    "description2": "Deploying high-speed, reliable digital infrastructure to power governance, education, and healthcare across every gram panchayat.",
+    "title3": "Bridging Distances, Unlocking Opportunities",
+    "description3": "Transforming rural socio-economic landscapes by bringing next-generation digital connectivity to underserved regions.",
+    "exploreSchemes": "Explore Schemes",
+    "viewDashboard": "View Dashboard"
+  },
+  "announcementTicker": {
+    "whatsNew": "WHAT'S NEW",
+    "announcements": [
+      "DBN portal updated with new features.",
+      "NBIP Phase-II scheme guidelines notified."
+    ]
+  },
+  "pmQuote": {
+    "quote": "Across the entire ecosystem of mobile, telecommunications, electronics, and technology, wherever there are global challenges, India has the opportunity to provide solutions to the world.",
+    "source": "ECONOMIC TIMES",
+    "date": "08 October 2025",
+    "viewEvent": "View Event"
+  },
+  "aboutDbn": {
+    "eyebrow": "ABOUT DBN",
+    "title": "Building an Inclusive Digital Bharat for All",
+    "description": "Provision of quality and affordable mobile and digital services across the rural and remote areas of the country, allowing non-discriminatory access to mobile and network services along with equitable access to knowledge and information dissemination, leading to a rapid socio-economic development with improved standard of living.",
+    "pillars": {
+      "connecting": "Connecting Every Corner",
+      "empowering": "Empowering Every Citizen",
+      "knowledge": "Enabling Knowledge Access",
+      "rural": "Driving Rural Development"
+    },
+    "readMore": "Read More About DBN"
+  },
+  "keyOfferings": {
+    "eyebrow": "SERVICES & INFORMATION",
+    "title": "Key Offerings & What's New",
+    "tabs": {
+      "schemes": "Schemes",
+      "tenders": "Tenders",
+      "initiatives": "Initiatives"
+    },
+    "schemesList": [
+      {
+        "title": "BharatNet — Optical Fibre to Gram Panchayats",
+        "subtext": "2,65,064 GPs with high speed optical fibre broadband"
+      },
+      {
+        "title": "Left Wing Extremism (LWE) Mobile Connectivity",
+        "subtext": "4G towers in 2,554 LWE affected villages"
+      },
+      {
+        "title": "4G Saturation Project",
+        "subtext": "14,383 mobile towers in uncovered rural areas"
+      }
+    ],
+    "cta": {
+      "title": "Explore All Our Schemes",
+      "subtext": "Driving rural high speed connectivity across Indian Gram Panchayats."
+    },
+    "whatsNewSidebar": {
+      "title": "What's New",
+      "bottomTabs": {
+        "pressReleases": "Press Releases",
+        "parliamentQas": "Parliament Q&As",
+        "tenders": "Tenders",
+        "circulars": "Circulars"
+      }
+    }
+  },
+  "recentDocs": {
+    "title": "Recent Documents",
+    "documents": [
+      {
+        "title": "Annual Report 2024-25",
+        "subtext": "Ministry of Communications",
+        "size": "8.4 MB"
+      },
+      {
+        "title": "Operational Guidelines",
+        "subtext": "DBN Scheme Guidelines",
+        "size": "2.6 MB"
+      },
+      {
+        "title": "Notifications",
+        "subtext": "Latest Government Notifications",
+        "size": "1.2 MB"
+      },
+      {
+        "title": "Acts & Rules",
+        "subtext": "Relevant Acts and Rules",
+        "size": "1.8 MB"
+      },
+      {
+        "title": "Tenders",
+        "subtext": "Latest Tender Documents",
+        "size": "3.1 MB"
+      }
+    ]
+  },
+  "userPersonas": {
+    "title": "Explore User Personas",
+    "personas": [
+      {
+        "title": "For State Government",
+        "description": "Resources and services for state government officials"
+      },
+      {
+        "title": "For Researcher",
+        "description": "Access data, reports, publications and insights"
+      },
+      {
+        "title": "For Citizen",
+        "description": "Information and services for general public"
+      }
+    ]
+  },
+  "importantLinks": {
+    "title": "Important Links",
+    "links": [
+      {
+        "title": "Digital India",
+        "description": "Power To Empower"
+      },
+      {
+        "title": "Telecom Technology Development Fund",
+        "description": "Funding R&D in Telecom"
+      },
+      {
+        "title": "Sanchar Saathi",
+        "description": "Citizen centric services"
+      },
+      {
+        "title": "Department of Telecommunications (DoT)",
+        "description": "Government of India"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "description": "Government of India"
+      },
+      {
+        "title": "PM Gati Shakti",
+        "description": "National Master Plan"
+      }
+    ]
+  },
+  "socialMedia": {
+    "eyebrow": "STAY CONNECTED",
+    "title": "In Social Media",
+    "platforms": {
+      "xTwitter": "X (Twitter)",
+      "youtubeFeed": "YouTube Feed",
+      "facebookPage": "Facebook Page",
+      "instagramPosts": "Instagram Posts"
+    }
+  },
+  "partners": {
+    "title": "Our Partners & Initiatives",
+    "subtitle": "Collaborating for a connected and empowered India"
+  },
+  "footer": {
+    "usefulLinks": "Useful Links",
+    "links": [
+      "Archives",
+      "Website Policies",
+      "Related Links",
+      "Sitemap",
+      "Help",
+      "Contact Us"
+    ],
+    "ownershipText": "This Website belongs to Department of Telecommunications, Ministry of Communications, Government of India.",
+    "subscribe": "Subscribe for Updates",
+    "lastUpdated": "Last Updated On:"
+  }
+}

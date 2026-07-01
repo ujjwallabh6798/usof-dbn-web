@@ -1,0 +1,761 @@
+Digital Bharat Nidhi (DBN) Website - Section-by-Section Audit Report
+====================================================================
+Audit Date: June 30, 2026
+Standards: DBIM v3.0, WCAG 2.1 AA, GIGW 3.0
+Audit Type: Pixel-level UI/UX Review from Screenshots
+
+====================================================================
+SECTION 1: HEADER
+====================================================================
+
+1. Overall Review
+Excellent alignment with DBIM guidelines and Government of India standards. Three-tier structure perfectly implemented.
+
+2. What is Good
+- Three-tier header structure (Utility Bar, Identity Bar, Nav Bar) correctly implemented
+- DBIM Primary Blue #18478F used for Utility and Nav bars
+- "भारत सरकार / Government of India" text present in Utility Bar
+- State Emblem of India correctly placed with appropriate size
+- Department hierarchy text: "Department of Telecommunications" → "Digital Bharat Nidhi (DBN)" → "Ministry of Communications, Government of India"
+- Digital India and DBN co-branding logos present
+- Search field with placeholder "Search DBN Portal..."
+- Navigation menu with dropdowns (Home, About DBN, Schemes & Projects, Financials & Analytics, Resources, Initiatives)
+- "Portal Last Updated: 28 June 2026" text in Nav Bar
+- Accessibility controls visible in Utility Bar (Screen Reader Access, Font size A- A A+, High contrast icon, Language हिंदी)
+- Consistent Noto Sans typography
+- Saffron bottom border on active nav item (Home)
+- Proper visual hierarchy between all header elements
+
+3. Issues Found
+- Cannot verify focus states from static screenshot
+- Cannot verify keyboard navigation from static screenshot
+- Cannot verify mobile responsiveness from this desktop screenshot
+
+4. Priority
+- Focus states: Medium (Cannot verify)
+- Keyboard navigation: Medium (Cannot verify)
+- Mobile responsiveness: Medium (Cannot verify)
+
+5. Recommended Fix
+- Verify that all interactive elements have visible focus states using DBIM mustard yellow #FFC107
+- Test full keyboard navigation flow through all header elements
+- Test mobile viewport rendering
+
+6. Missing Elements
+- None identified from this screenshot
+
+7. Design Suggestions
+- Layout: Perfect three-tier government header layout
+- Typography: Excellent hierarchy and font usage
+- Colors: 100% DBIM-compliant blue palette
+- Spacing: Well-balanced padding and margins
+- Alignment: All elements perfectly aligned
+- Icons: Cannot verify style consistency from screenshot alone
+
+---
+
+Section Scores:
+DBIM Compliance: 10/10
+UI Design: 10/10
+UX: 9/10 (Cannot verify interactive aspects)
+Accessibility: 8/10 (Cannot verify focus/keyboard)
+Overall: 9.25/10
+
+
+====================================================================
+SECTION 2: HERO SLIDER + ANNOUNCEMENT TICKER
+====================================================================
+
+1. Overall Review
+Hero section is professionally designed with good DBIM compliance. Announcement ticker is clear and visible.
+
+2. What is Good
+- HERO:
+  - Large hero background image of telecom tower with sunset, appropriate for DBN
+  - Dark blue gradient overlay from left for text readability
+  - Main heading: "Connecting Every Village, Empowering Every Citizen" (white, large, bold)
+  - Saffron accent underline below heading (#F06200) — perfect DBIM accent usage
+  - Description text: "Building a digitally connected and inclusive India through the robust middle-mile Optical Fibre Cable (OFC) network network across rural sectors."
+  - Two CTAs: "Explore Schemes" (filled blue primary button) and "View Dashboard" (outline white button)
+  - Carousel controls: Previous (‹), Next (›), Pause/Play, Pagination dots (3 slides)
+  - Controls container has semi-transparent dark blue background with rounded corners
+  - Good text contrast (white on dark blue gradient)
+
+- ANNOUNCEMENT TICKER:
+  - Blue background strip
+  - "📢 WHAT'S NEW" label on left
+  - Two announcements: "DBN portal updated with new features." and "NBIP Phase-II scheme guidelines notified."
+  - "NEW" badges (orange background, white text) next to announcements
+  - "View All →" link on right
+  - YouTube play button icon on far right
+
+3. Issues Found
+- HERO:
+  - Typo in description: "network network" (duplicate word)
+  - Border-radius on CTA buttons: Cannot verify exact value from screenshot, ensure it's DBIM-standard 2-6px
+  - Carousel pagination dots: Active dot looks like blue circle with white ring, inactive are light gray — good, but verify size consistency
+  - Cannot verify if carousel pauses on hover/focus from static screenshot
+  - Cannot verify touch target sizes from screenshot
+
+- ANNOUNCEMENT TICKER:
+  - "NEW" badge color: Verify it's DBIM saffron #F06200 (looks correct)
+  - Cannot verify if ticker animates or scrolls from static screenshot
+  - Cannot verify link hover/focus states
+
+4. Priority
+- Typo in description: High
+- CTA border-radius: Medium
+- Carousel pause on hover/focus: High
+- Touch targets: Medium
+
+5. Recommended Fix
+- Fix typo: Change "network network" to "network" in hero description
+- Set CTA button border-radius to exactly 4px (DBIM standard)
+- Implement carousel pause-on-hover and pause-on-focus functionality
+- Ensure all interactive elements have minimum 44x44px touch targets
+- Verify "NEW" badge color is exactly #F06200 (DBIM Saffron)
+- Test announcement ticker animation (if animated) and ensure it respects prefers-reduced-motion
+
+6. Missing Elements
+- None identified from screenshot
+
+7. Design Suggestions
+- Layout: Hero split layout is excellent, ticker full-width is good
+- Typography: Perfect heading hierarchy
+- Colors: Excellent DBIM blue + saffron usage
+- Buttons: Good primary/outline variant distinction
+- Images: Great choice of telecom tower image
+- Spacing: Well-balanced
+- Alignment: All text left-aligned, controls centered at bottom
+- Responsiveness: Cannot verify from desktop screenshot
+
+---
+
+Section Scores:
+DBIM Compliance: 9/10
+UI Design: 9/10
+UX: 8/10
+Accessibility: 7/10
+Overall: 8.25/10
+
+
+====================================================================
+SECTION 3: PM QUOTE SECTION
+====================================================================
+
+1. Overall Review
+Clean, well-structured quote section with appropriate government branding.
+
+2. What is Good
+- Light blue background (#EBF2FF — DBIM Blue 50, perfect!)
+- White container card with rounded corners
+- Circular portrait image of Hon'ble Prime Minister Shri Narendra Modi on left
+- Quote icon (double quote marks, blue) above quote text
+- Quote text: "Across the entire ecosystem of mobile, telecommunications, electronics, and technology, wherever there are global challenges, India has the opportunity to provide solutions to the world."
+- Quote attribution: "ECONOMIC TIMES" and date "08.10.2025"
+- "📝 VIEW EVENT" button on right (outline style, blue border/text)
+- Good visual balance between image, quote, and button
+- Proper white space
+
+3. Issues Found
+- Card border-radius: Cannot verify exact value, ensure 2-6px (DBIM standard)
+- "VIEW EVENT" button border-radius: Verify DBIM-standard 4px
+- Button text is uppercase ("VIEW EVENT") — DBIM recommends Title Case for buttons, not ALL CAPS
+- Portrait image circular crop: Verify it's perfectly centered
+- Cannot verify hover/focus states on button
+- Date format: "08.10.2025" — consider using more readable "08 October 2025" format for consistency with header last updated date
+- No Hindi translation of quote (optional but recommended for government portals)
+
+4. Priority
+- Button text case: Medium
+- Date format consistency: Low
+- Border-radius: Medium
+
+5. Recommended Fix
+- Change "VIEW EVENT" button text to Title Case: "View Event"
+- Standardize all button border-radius to 4px
+- Change date format from "08.10.2025" to "08 October 2025" to match header's "28 June 2026" format
+- Add proper hover/focus states to "View Event" button using DBIM styles
+- Verify circular crop on PM portrait is perfectly centered
+
+6. Missing Elements
+- Optional: Hindi translation of quote
+
+7. Design Suggestions
+- Layout: Excellent left-image + right-content layout
+- Typography: Good quote styling, attribution hierarchy clear
+- Colors: Perfect DBIM Blue 50 background
+- Buttons: Fix case and border-radius
+- Images: Good circular portrait
+- Spacing: Well-balanced padding
+- Alignment: All elements well-aligned
+- Responsiveness: Cannot verify from desktop screenshot
+
+---
+
+Section Scores:
+DBIM Compliance: 8/10
+UI Design: 9/10
+UX: 8/10
+Accessibility: 8/10
+Overall: 8.25/10
+
+
+====================================================================
+SECTION 4: ABOUT DBN SECTION
+====================================================================
+
+1. Overall Review
+Outstanding DBIM-compliant section with perfect visual hierarchy and layout.
+
+2. What is Good
+- Section background: Light blue #EBF2FF (DBIM Blue 50)
+- Main container: White card with subtle shadow
+- Left content area:
+  - Eyebrow: "— ABOUT DBN" with saffron accent line (#F06200)
+  - Heading: "Building an Inclusive Digital Bharat for All" (dark blue, bold, large)
+  - Saffron divider below heading
+  - Description text: Two paragraphs, well-spaced, readable
+  - Four core pillar cards:
+    - "Connecting Every Corner" (map icon)
+    - "Empowering Every Citizen" (people icon)
+    - "Enabling Knowledge Access" (book icon)
+    - "Driving Rural Development" (trending up icon)
+    - Each pillar: White background, subtle border, centered icon + text
+- Right area: Large, beautiful image of telecom tower with rural landscape and network visualization
+- Perfect split layout (50/50 or similar)
+- Excellent use of DBIM color palette
+- Consistent line icons
+- Good white space and padding
+
+3. Issues Found
+- Card border-radius: Cannot verify exact value from screenshot, ensure it's DBIM-standard 6px maximum (looks like ~8px currently, reduce to 4-6px)
+- Pillar card borders: Verify consistency across all four cards
+- No "Read More" CTA linking to full About page
+- Image on right: Cannot verify if it has proper alt text (from screenshot alone)
+- Text alignment: Description text left-aligned, pillars centered — good, no issues
+- No Hindi translation available (optional but recommended)
+
+4. Priority
+- Card border-radius: Medium
+- "Read More" CTA: Medium
+- Pillar border consistency: Low
+
+5. Recommended Fix
+- Reduce main card border-radius from ~8px to DBIM-standard 4px or 6px
+- Add a "Read More About DBN →" CTA button below the description text, using DBIM primary filled style (blue background, white text, 4px border-radius, min 44px height)
+- Ensure all four pillar cards have identical border styling, padding, and dimensions
+- Verify right-side image has descriptive alt text for accessibility
+
+6. Missing Elements
+- "Read More About DBN" CTA button
+- Optional: Hindi translation of heading and description
+
+7. Design Suggestions
+- Layout: Perfect split layout, no changes needed
+- Typography: Excellent hierarchy and readability
+- Colors: 100% DBIM-compliant
+- Buttons: Add recommended CTA button
+- Cards: Fix border-radius, ensure pillar consistency
+- Images: Great choice of relevant image
+- Icons: Consistent line icons, perfect
+- Spacing: Ideal white space
+- Alignment: Perfect left/right alignment
+- Responsiveness: Cannot verify from desktop screenshot, but layout looks responsive-friendly
+
+---
+
+Section Scores:
+DBIM Compliance: 9/10
+UI Design: 10/10
+UX: 9/10
+Accessibility: 9/10
+Overall: 9.25/10
+
+
+====================================================================
+SECTION 5: KEY OFFERINGS & WHAT'S NEW
+====================================================================
+
+1. Overall Review
+Good section structure with tabs and news feed, but some UI inconsistencies and DBIM compliance issues noted.
+
+2. What is Good
+- Section background: Light blue (#EBF2FF, DBIM Blue 50)
+- Left area: "Key Offerings & What's New"
+  - Eyebrow: "— SERVICES & INFORMATION" (saffron)
+  - Heading: "Key Offerings & What's New" (dark blue, bold)
+  - Saffron divider
+  - Illustration on right (telecom icons + cityscape, light blue background)
+  - "View All →" link below illustration
+  - Tabs: "Schemes", "Tenders", "Initiatives" (with icons)
+  - Schemes tab active (blue bottom border)
+  - Three scheme cards:
+    - "BharatNet — Optical Fibre to Gram Panchayats"
+      - Subtext: "2,65,064 GPs with high speed optical fibre broadband"
+      - Status: "ONGOING" badge (light green background)
+      - Arrow icon on right
+    - "Left Wing Extremism (LWE) Mobile Connectivity"
+      - Subtext: "4G towers in 2,554 LWE affected villages"
+      - "ONGOING" badge
+      - Arrow icon
+    - "4G Saturation Project"
+      - Subtext: "14,383 mobile towers in uncovered rural areas"
+      - "ONGOING" badge
+      - Arrow icon
+  - Bottom CTA card:
+    - "EXPLORE ALL OUR SCHEMES" (bold, uppercase)
+    - Subtext: "Driving rural high speed connectivity across Indian Gram Panchayats."
+    - "View All Schemes →" link on right
+
+- Right area: "What's New" sidebar
+  - Dark blue background (#18478F, DBIM Primary Blue)
+  - Heading: "What's New" (white, bold)
+  - "View All →" link (white)
+  - News feed items with date, type badge, title:
+    - 03 JUN: Dashboard - "BharatNet Update — 2,65,064 Gram Panchayats Connected via OFC"
+    - 15 SEP: Tender - "RFQ for Third Party Audit of BharatNet Pilot Project — Bihar"
+    - 29 NOV: Circular - "Amendment of LWE-II Agreement No. 30-164/2018-USOF"
+    - 15 [Month]: Press Release - "Telecom Sector Reforms — Improving Quality of Services in Rural India"
+  - Bottom tabs: "Press Releases", "Parliament Q&As", "Tenders", "Circulars" (white text on dark blue)
+  - Blue vertical scrollbar on right edge of sidebar
+
+3. Issues Found
+- Left area:
+  - "EXPLORE ALL OUR SCHEMES" text is ALL CAPS — DBIM recommends Title Case
+  - Scheme card borders/spacing: Verify consistency across all three cards
+  - Scheme arrow icons: Ensure consistent size and alignment
+  - "ONGOING" badge color: Verify it's appropriate DBIM color (light green looks good)
+  - Tab active state: Blue bottom border looks good, verify height/width
+  - Eyebrow text "SERVICES & INFORMATION" is ALL CAPS — DBIM recommends Title Case ("Services & Information")
+  - Heading "Key Offerings & What's New" is good (Title Case)
+
+- Right area (What's New):
+  - News item date format: "03 JUN", "15 SEP", etc. — consider consistency with header date format
+  - News item type badges: "Dashboard", "Tender", "Circular", "Press Release" — verify colors are DBIM-compliant (orange/brown looks okay, but standardize)
+  - News item hover/focus states: Cannot verify from screenshot
+  - Sidebar background color: Verify it's exactly DBIM Primary Blue #18478F (looks correct)
+  - Bottom tabs text: "Press Releases", "Parliament Q&As", etc. — good (Title Case)
+  - Scrollbar: Custom blue scrollbar looks okay, ensure it's accessible
+
+- General:
+  - Link "View All →" in both areas: Verify consistent styling
+  - Cannot verify mobile responsiveness from desktop screenshot
+  - Cannot verify hover/focus states on any interactive elements
+
+4. Priority
+- ALL CAPS text fix: Medium
+- Scheme card consistency: Medium
+- Date format consistency: Low
+
+5. Recommended Fix
+- Change "SERVICES & INFORMATION" to "Services & Information" (Title Case)
+- Change "EXPLORE ALL OUR SCHEMES" to "Explore All Our Schemes" (Title Case)
+- Standardize all interactive link/button border-radius to DBIM 4px
+- Ensure all three scheme cards have identical padding, borders, and spacing
+- Verify "ONGOING" badge color is consistent and accessible
+- Standardize news item type badge colors to DBIM-compliant palette if needed
+- Test all hover/focus states using DBIM mustard yellow #FFC107 focus rings
+- Ensure all interactive elements have minimum 44x44px touch targets
+
+6. Missing Elements
+- None critical, but consider adding Hindi translations for key headings
+
+7. Design Suggestions
+- Layout: Good two-column layout, sidebar on right works well
+- Typography: Fix ALL CAPS issues, otherwise good
+- Colors: Excellent DBIM blue usage
+- Buttons/Links: Standardize border-radius and states
+- Cards: Ensure scheme card consistency
+- Icons: Verify all icons are consistent line style
+- Spacing: Good, verify consistency
+- Alignment: Check all arrow icons are right-aligned consistently
+- Responsiveness: Test mobile view, ensure tabs stack and sidebar collapses appropriately
+
+---
+
+Section Scores:
+DBIM Compliance: 7/10
+UI Design: 8/10
+UX: 8/10
+Accessibility: 7/10
+Overall: 7.5/10
+
+
+====================================================================
+SECTION 6: RECENT DOCUMENTS, USER PERSONAS, IMPORTANT LINKS
+====================================================================
+
+1. Overall Review
+Three cards side-by-side, following DBIM blue palette and clean design, good layout.
+
+2. What is Good
+- Three columns of white cards with rounded corners, light blue background section
+- LEFT CARD: Recent Documents
+  - Eyebrow: "📑 Recent Documents" with saffron accent line
+  - "View All →" link top-right
+  - Five document items:
+    - "Annual Report 2024-25" with Ministry of Communications subtext and download icon, blue circle bg
+    - "Operational Guidelines" with DBN Scheme Guidelines subtext, green circle bg
+    - "Notifications" with Latest Government Notifications subtext, blue circle bg
+    - "Acts & Rules" with Relevant Acts and Rules subtext, orange circle bg
+    - "Tenders" with Latest Tender Documents subtext, blue circle bg
+  - Bottom CTA bar: "📂 Browse All Documents →"
+- MIDDLE CARD: User Personas
+  - Eyebrow: "👤 Explore User Personas" with saffron accent line
+  - "View All →" link top-right
+  - Three personas:
+    - "For State Government" (govt icon, blue bg, "03 / 03" badge)
+    - "For Researcher" (researcher icon, light blue bg, "01 / 03" badge)
+    - "For Citizen" (citizen icon, light green bg, "02 / 03" badge)
+  - Carousel controls: Previous (‹), Next (›), pagination dots
+  - Bottom CTA bar: "👥 View All User Personas →"
+- RIGHT CARD: Important Links
+  - Eyebrow: "🔗 Important Links" with saffron accent line
+  - "View All →" link top-right
+  - Six link items with icons:
+    - Digital India: "Power To Empower"
+    - Telecom Technology Development Fund: "Funding R&D in Telecom"
+    - Sanchar Saathi: "Citizen centric services"
+    - Department of Telecommunications (DoT): "Government of India"
+    - Ministry of Electronics & Information Technology: "Government of India"
+    - PM Gati Shakti: "National Master Plan"
+  - Bottom CTA bar: "🔍 Explore All Links →"
+- Consistent card styling, icons, typography, and spacing
+- Good use of DBIM blue and saffron colors
+- Clear visual hierarchy in each card
+
+3. Issues Found
+- Card border-radius: Cannot verify exact value from screenshot, ensure it's DBIM-standard 2-6px (max 6px)
+- ALL CAPS text: Check if any headings/CTAs are ALL CAPS (need to ensure Title Case)
+- Hover/focus states: Cannot verify from static screenshot
+- Carousel accessibility: Cannot verify pause-on-hover/focus, touch targets
+- Consistency check: Verify all three cards have identical padding, border-radius, and shadow
+- Date format consistency (if any dates present): Check for consistency with header
+- Hindi translations: Not visible in screenshot (optional but recommended)
+- Touch target size: Verify all links/buttons have min 44x44px touch area
+
+4. Priority
+- Border-radius consistency: Medium
+- Hover/focus states: Medium
+- Carousel accessibility: High
+- ALL CAPS check: Low
+
+5. Recommended Fix
+- Standardize all card border-radius to DBIM-standard 4px
+- Ensure all headings/CTAs use Title Case, not ALL CAPS
+- Add visible hover/focus states using DBIM mustard yellow #FFC107
+- Implement carousel pause-on-hover and pause-on-focus functionality
+- Ensure all interactive elements (links/buttons/carousel controls) have min 44x44px touch targets
+- Verify consistent padding, borders, and shadows across all three cards
+
+6. Missing Elements
+- Optional: Hindi translations for all text elements
+- Optional: Alt text verification for all images/icons
+
+7. Design Suggestions
+- Layout: Excellent three-column grid layout
+- Typography: Good hierarchy, verify Title Case usage
+- Colors: Perfect DBIM blue and saffron usage
+- Buttons/Links: Consistent styling across cards
+- Cards: Fix border-radius, ensure consistency
+- Icons: Consistent line style (verify all icons match)
+- Spacing: Well-balanced, verify consistency
+- Alignment: Perfect alignment across all cards
+- Responsiveness: Cannot verify from desktop screenshot, but grid looks responsive-friendly
+
+---
+
+Section Scores:
+DBIM Compliance: 8/10
+UI Design: 9/10
+UX: 8/10
+Accessibility: 7/10
+Overall: 8/10
+
+
+====================================================================
+SECTION 7: SOCIAL MEDIA FEED
+====================================================================
+
+1. Overall Review
+Four-column social media feed, clean design, DBIM-compliant colors.
+
+2. What is Good
+- Light blue section background (#EBF2FF, DBIM Blue 50)
+- Eyebrow: "— STAY CONNECTED" (saffron)
+- Heading: "In Social Media" (dark blue, bold)
+- Saffron divider below heading
+- Four cards (X/Twitter, YouTube, Facebook, Instagram):
+  - Each card has white background, rounded corners
+  - Top: Social icon + name + "View All →" link
+  - Feed content with posts/thumbnails
+- Consistent styling across all four cards
+- Good visual hierarchy
+
+3. Issues Found
+- Card border-radius: Cannot verify exact value, ensure DBIM-standard 2-6px
+- Eyebrow text "STAY CONNECTED" is ALL CAPS — DBIM recommends Title Case
+- Hover/focus states: Cannot verify from static screenshot
+- Feed content accessibility: Cannot verify alt text for images/videos
+- ALL CAPS check: Ensure no unnecessary ALL CAPS text
+- Touch target size: Verify all links/buttons are min 44x44px
+- Carousel/feed navigation: Verify accessibility controls if present
+
+4. Priority
+- ALL CAPS eyebrow fix: Low
+- Hover/focus states: Medium
+- Touch targets: Medium
+
+5. Recommended Fix
+- Change "STAY CONNECTED" to "Stay Connected" (Title Case)
+- Standardize all card border-radius to DBIM-standard 4px
+- Add visible hover/focus states using DBIM mustard yellow #FFC107
+- Ensure all interactive elements have min 44x44px touch targets
+- Verify alt text for all images/video thumbnails
+- Test feed navigation accessibility
+
+6. Missing Elements
+- Optional: Hindi translations for all text elements
+
+7. Design Suggestions
+- Layout: Good four-column grid
+- Typography: Fix ALL CAPS eyebrow, otherwise good
+- Colors: Excellent DBIM blue usage
+- Cards: Fix border-radius
+- Spacing: Well-balanced
+- Alignment: Good alignment across cards
+- Responsiveness: Cannot verify from desktop screenshot
+
+---
+
+Section Scores:
+DBIM Compliance: 8/10
+UI Design: 9/10
+UX: 8/10
+Accessibility: 7/10
+Overall: 8/10
+
+
+====================================================================
+SECTION 8: MEDIA GALLERY (PHOTOS & VIDEOS)
+====================================================================
+
+1. Overall Review
+Two-column media gallery (left: photo carousel, right: video grid), clean design.
+
+2. What is Good
+- Light blue section background
+- LEFT: Photo carousel
+  - Large image of PM Janman scheme event
+  - Carousel controls: Previous (‹), Next (›), pagination dots, "3 / 4" indicator
+- RIGHT: Video grid
+  - Two video thumbnails (one larger, one smaller)
+  - YouTube play button over each thumbnail
+- Good visual balance between left and right columns
+- Clean, minimal design
+
+3. Issues Found
+- Carousel accessibility: Cannot verify pause-on-hover/focus, keyboard navigation
+- ALL CAPS check: Verify no unnecessary ALL CAPS text
+- Hover/focus states: Cannot verify from static screenshot
+- Touch target size: Verify all controls are min 44x44px
+- Video thumbnail alt text: Cannot verify from screenshot
+- Photo carousel alt text: Cannot verify from screenshot
+
+4. Priority
+- Carousel accessibility: High
+- Hover/focus states: Medium
+- Touch targets: Medium
+
+5. Recommended Fix
+- Implement carousel pause-on-hover and pause-on-focus functionality
+- Ensure all carousel controls (Previous/Next/Pagination) are keyboard accessible
+- Add visible focus states using DBIM mustard yellow #FFC107
+- Ensure all interactive elements have min 44x44px touch targets
+- Verify descriptive alt text for all photo/video thumbnails
+- Test keyboard navigation through the gallery
+
+6. Missing Elements
+- Optional: Hindi translations for any text elements
+- Optional: Photo/video captions in both languages
+
+7. Design Suggestions
+- Layout: Good two-column gallery layout
+- Typography: No issues visible
+- Colors: Good, no DBIM conflicts
+- Images/Videos: Verify accessibility attributes
+- Spacing: Well-balanced
+- Responsiveness: Cannot verify from desktop screenshot
+
+---
+
+Section Scores:
+DBIM Compliance: 8/10
+UI Design: 9/10
+UX: 8/10
+Accessibility: 6/10
+Overall: 7.75/10
+
+
+====================================================================
+SECTION 9: OUR PARTNERS & INITIATIVES
+====================================================================
+
+1. Overall Review
+White container card with partner logo carousel, clean DBIM-compliant design.
+
+2. What is Good
+- White container card with rounded corners, light blue section background
+- Eyebrow: "— OUR PARTNERS & INITIATIVES" with saffron accents on both sides
+- Heading: "Our Partners & Initiatives" (dark blue, bold, centered)
+- Subheading: "Collaborating for a connected and empowered India" (centered, lighter gray)
+- Partner logo carousel with:
+  - Previous (‹) button left, Next (›) button right
+  - Visible logos: BBNL, India Post, Digital India, India.gov.in, G20 India
+  - Pagination dots (one dark blue, rest light blue)
+- Clean, centered layout
+- Good use of DBIM blue and saffron colors
+
+3. Issues Found
+- Card border-radius: Cannot verify exact value, ensure DBIM-standard 2-6px
+- Eyebrow text "OUR PARTNERS & INITIATIVES" is ALL CAPS — DBIM recommends Title Case
+- Carousel accessibility: Cannot verify pause-on-hover/focus, keyboard navigation
+- Hover/focus states: Cannot verify from static screenshot
+- Touch target size: Verify all buttons are min 44x44px
+- Logo alt text: Cannot verify from screenshot
+- ALL CAPS fix: Change to Title Case
+
+4. Priority
+- ALL CAPS eyebrow fix: Low
+- Carousel accessibility: High
+- Hover/focus states: Medium
+- Touch targets: Medium
+
+5. Recommended Fix
+- Change "OUR PARTNERS & INITIATIVES" to "Our Partners & Initiatives" (Title Case)
+- Standardize card border-radius to DBIM-standard 4px
+- Implement carousel pause-on-hover and pause-on-focus functionality
+- Add visible focus states using DBIM mustard yellow #FFC107
+- Ensure all interactive elements have min 44x44px touch targets
+- Verify descriptive alt text for all partner logos
+- Test keyboard navigation through the carousel
+
+6. Missing Elements
+- Optional: Hindi translations for all text elements
+- Optional: Partner names below each logo (for accessibility)
+
+7. Design Suggestions
+- Layout: Excellent centered carousel layout
+- Typography: Fix ALL CAPS eyebrow, otherwise perfect
+- Colors: Perfect DBIM blue and saffron usage
+- Buttons: Fix border-radius, add proper states
+- Spacing: Well-balanced, ideal white space
+- Alignment: Perfect centered alignment
+- Responsiveness: Cannot verify from desktop screenshot, but layout looks responsive-friendly
+
+---
+
+Section Scores:
+DBIM Compliance: 8/10
+UI Design: 10/10
+UX: 9/10
+Accessibility: 7/10
+Overall: 8.5/10
+
+
+====================================================================
+SECTION 10: FOOTER
+====================================================================
+
+1. Overall Review
+Footer has good content structure but DBIM compliance and accessibility issues need fixing.
+
+2. What is Good
+- Useful Links section present
+- Government ownership notice ("This Website belongs to...") visible
+- Social media icons (X, YouTube, Facebook, Instagram) present
+- MyGov and India.gov.in co-branding badges present
+- Last updated date visible
+- Scroll-to-top button present
+- Good use of white space
+- Clean layout structure
+
+3. Issues Found
+- Background color: Is it DBIM Key Blue #0A2240? Verify (from previous code review we saw it was #0d285c)
+- "Useful Links" implemented as divs instead of semantic <a>/<Link> tags
+- No proper hover/focus states on links
+- Last updated date inconsistent with header (footer vs header dates)
+- Missing DBIM-required sections: Detailed contact info, Sitemap, Website Policies, Help, Accessibility Statement, Terms & Conditions, Privacy Policy, Copyright notice
+- Social icons: Are they consistent line style with rest of site?
+- Scroll-to-top button: Verify min 44x44px touch target
+- No ARIA labels on social links/scroll-to-top
+- "Subscribe For Updates" present but no functionality
+- Hindi translations missing (optional but recommended)
+
+4. Priority
+- Background color fix: High
+- Semantic links: High
+- Missing footer sections: High
+- Last updated date sync: Medium
+- Icon consistency: Low
+
+5. Recommended Fix
+- Change footer background to DBIM Key Blue #0A2240
+- Replace all link divs with Next.js <Link> or semantic <a> tags
+- Add hover:text-white and proper focus states using DBIM mustard yellow #FFC107
+- Sync last updated date across header and footer
+- Add missing footer sections: Contact Info, Sitemap, Policies, Help, Accessibility Statement, Copyright notice
+- Replace custom social icons with lucide-react line icons for consistency
+- Increase scroll-to-top button to min 44x44px
+- Add ARIA labels to all social links and scroll-to-top button
+- Either implement subscription functionality or remove the text
+
+6. Missing Elements
+- Detailed Contact Information
+- Sitemap link
+- Website Policies page links
+- Accessibility Statement link
+- Terms & Conditions link
+- Privacy Policy link
+- Copyright notice
+- Proper semantic link markup
+- Consistent icon style
+
+7. Design Suggestions
+- Layout: Expand to 3-4 columns for better link organization
+- Typography: Keep current, ensure good contrast on blue background
+- Colors: Fix background to DBIM Key Blue
+- Buttons: Ensure scroll-to-top has proper size and states
+- Icons: Use lucide-react for socials to match header
+- Spacing: Good, maintain with new sections
+- Responsiveness: Ensure columns stack properly on mobile
+- Accessibility: Fix links, add ARIA labels, improve touch targets
+
+---
+
+Section Scores:
+DBIM Compliance: 5/10
+UI Design: 7/10
+UX: 6/10
+Accessibility: 4/10
+Overall: 5.5/10
+
+
+====================================================================
+APPENDIX A: COMMENTED-OUT SECTIONS (TO BE IMPLEMENTED)
+====================================================================
+
+The following sections exist in codebase but are commented out:
+- Resources Quick Access (RecentDoc)
+- Our Journey
+- Our Activities
+- DBN Media
+- Media Gallery
+
+These should be reviewed and either implemented or removed.
+
+
+====================================================================
+END OF REPORT
+====================================================================
