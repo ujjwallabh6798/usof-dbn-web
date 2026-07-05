@@ -250,7 +250,7 @@ const COMPLETED_SCHEMES = [
     icon: "https://usof.gov.in/img/schemes/1782806157_7f1b827665606c1f6159.png",
     isExternal: false,
     description: "The Government approved a proposal to implement a Comprehensive Telecom Development Plan (CTDP) for the North-Eastern Region. The project aims at providing mobile coverage to the States of Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura.",
-    descriptionHi: "सरकार ने उत्तर-पूर्वी क्षेत्र के लिए व्यापक दूरसंचार विकास योजना (CTDP) लागू करने के प्रस्ताव को मंजूरी दी। इसका उद्देश्य पूर्वोत्तर राज्यों में मोबाइल कवरेज प्रदान करना है।",
+    descriptionHi: "सरकार ने उत्तर-पूर्वी क्षेत्र के लिए व्यापक दूरसंचार विकास योजना (CTDP) लागू करने के प्रस्ताव को मंजूरी दी। इसका उद्देश्य पूर्वोत्तर राज्यों में mobile कवरेज प्रदान करना है।",
     subProjects: [
       {
         title: "Uncovered Villages and National Highway (NH) sites",
@@ -267,15 +267,23 @@ export default function CompletedSchemesPage() {
   const [activeSubTab, setActiveSubTab] = React.useState(0);
   const isHindi = lang === "hi";
 
-  // ── 1. Content Area ke liye Ref Setup kiya ──
   const contentSectionRef = React.useRef<HTMLDivElement>(null);
+  
+  // ── REFINED LOGIC: Initial load par auto-scroll rokne ke liye Ref ──
+  const isFirstRender = React.useRef(true);
 
   React.useEffect(() => {
     setActiveSubTab(0);
     
-    // ── 2. Click hone pr smooth scroll trigger (Desktop scale par thoda upar offset ke sath align krne ke liye window.scrollTo use kiya hai) ──
+    // Agar ye pehli baar render ho raha hai, toh flag ko false karein aur scroll skip karein
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
+    
+    // User jab click karega tabhi ye block chalega
     if (contentSectionRef.current) {
-      const yOffset = -24; // top sticky menu ya padding adjust krne ke liye
+      const yOffset = -24; 
       const element = contentSectionRef.current;
       const y = element.getBoundingClientRect().top + window.scrollY + yOffset;
       
@@ -284,8 +292,8 @@ export default function CompletedSchemesPage() {
   }, [activeScheme]);
 
   const handleSidebarClick = (scheme: typeof COMPLETED_SCHEMES[0]) => {
-    if (scheme.isExternal && scheme.url) {
-      window.open(scheme.url, "_blank", "noopener,noreferrer");
+    if (scheme.isExternal && (scheme as any).url) {
+      window.open((scheme as any).url, "_blank", "noopener,noreferrer");
     } else {
       setActiveScheme(scheme);
     }
@@ -322,11 +330,11 @@ export default function CompletedSchemesPage() {
         </div>
       </section>
 
-      {/* ── SECTION 2: WORKSPACE LAYOUT (Sticky Sidebar + Scrollable Whitish Right Content) ── */}
+      {/* ── SECTION 2: WORKSPACE LAYOUT ── */}
       <main className="w-full py-12 px-4 sm:px-6 lg:px-8 bg-white flex-1">
         <div className="max-w-7xl mx-auto lg:px-10 flex flex-col lg:flex-row gap-8 items-start">
           
-          {/* LEFT SIDEBAR NAVIGATION: STICKY LOCK PATTERN */}
+          {/* LEFT SIDEBAR NAVIGATION */}
           <nav className="w-full lg:w-[280px] shrink-0 lg:sticky lg:top-6 space-y-0 border-y lg:border border-gray-200 divide-y divide-gray-200 rounded-sm" aria-label="Schemes Directory">
             {COMPLETED_SCHEMES.map((scheme) => {
               const isSelected = activeScheme.id === scheme.id;
@@ -355,12 +363,10 @@ export default function CompletedSchemesPage() {
             })}
           </nav>
 
-          {/* RIGHT VIEW PANEL: SCROLLABLE WITH EXCLUSIVE HORIZONTAL TABS */}
-          {/* ── 3. Yahan Ref ko attach kiya jhan se content shuru hota hai ── */}
+          {/* RIGHT VIEW PANEL */}
           <section ref={contentSectionRef} className="flex-1 w-full min-w-0">
             <div className="space-y-6">
               
-              {/* Dynamic Content Headline */}
               <div>
                 <h2 className="text-[22px] font-bold text-gray-900 uppercase tracking-tight" style={{ color: T.key }}>
                   {isHindi ? activeScheme.titleHi : activeScheme.title}
@@ -368,7 +374,6 @@ export default function CompletedSchemesPage() {
                 <div className="w-12 h-0.5 mt-2 bg-gray-200" />
               </div>
 
-              {/* Scope Framework Text Description */}
               <p className="text-[15px] text-gray-600 leading-relaxed font-normal">
                 {isHindi ? activeScheme.descriptionHi : activeScheme.description}
               </p>
@@ -381,7 +386,6 @@ export default function CompletedSchemesPage() {
                       {isHindi ? "परियोजनाएं" : "PROJECTS"}
                     </h3>
                     
-                    {/* Horizontal Ribbon Tabs Container */}
                     <div className="flex border border-[#0B3A82] overflow-hidden" style={{ borderRadius: T.radiusCard }}>
                       {activeScheme.subProjects.map((sub, idx) => {
                         const isSubSelected = activeSubTab === idx;
@@ -403,7 +407,6 @@ export default function CompletedSchemesPage() {
                     </div>
                   </div>
 
-                  {/* ACTIVE SUB-PROJECT CARD PANEL */}
                   {activeSubProject && (
                     <div className="bg-white border border-gray-200 p-6 space-y-4" style={{ borderRadius: T.radiusCard }}>
                       <h4 className="text-base font-bold text-gray-900 tracking-tight uppercase">

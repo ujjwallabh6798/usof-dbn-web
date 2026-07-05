@@ -201,7 +201,6 @@ export default function TendersPage() {
                 type="text"
                 placeholder="Search tenders by keyword or reference..."
                 className="w-full pl-9 pr-4 py-2 text-xs font-medium bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:ring-1 text-gray-800 transition-all"
-                style={{ focusVisibleRingColor: T.primary }}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />

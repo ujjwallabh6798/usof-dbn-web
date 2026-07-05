@@ -371,7 +371,6 @@ export default function FAQPage() {
               type="text"
               placeholder="Search across this category for questions or keywords..."
               className="w-full pl-11 pr-4 py-3 text-sm font-medium bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-1 text-gray-800 transition-all shadow-sm"
-              style={{ focusVisibleRingColor: T.primary }}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />

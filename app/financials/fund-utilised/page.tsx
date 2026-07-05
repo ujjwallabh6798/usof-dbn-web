@@ -60,7 +60,9 @@ export default function FundUtilisedPage() {
     chart: {
       type: "xy",
       backgroundColor: "transparent",
-      fontFamily: "inherit",
+      style: {
+        fontFamily: "inherit",
+      },
     },
     title: {
       text: "",

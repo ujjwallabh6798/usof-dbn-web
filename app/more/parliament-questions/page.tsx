@@ -149,7 +149,6 @@ export default function ParliamentQuestionsPage() {
                 type="text"
                 placeholder="Search by Question No. or Keyword..."
                 className="w-full pl-9 pr-4 py-2.5 text-xs font-medium bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:bg-white focus:ring-1 text-gray-800 transition-all"
-                style={{ focusVisibleRingColor: T.primary }}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />

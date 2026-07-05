@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import NextImage from "next/image";
-import { Download, smartphone, Calendar, ArrowUpRight } from "lucide-react";
+import { Download, Calendar, ArrowUpRight } from "lucide-react";
 
 const Image = NextImage as any;
 

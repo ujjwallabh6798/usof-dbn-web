@@ -8,16 +8,8 @@ const nextConfig = {
         port: '',
         pathname: '/vi/**',
       },
-      // Add any other external image domains you use
-      // For example, if you have other external images:
-      // {
-      //   protocol: 'https',
-      //   hostname: 'images.unsplash.com',
-      //   port: '',
-      //   pathname: '/**',
-      // },
     ],
   },
 };
 
-module.exports = nextConfig;
+export default nextConfig;
