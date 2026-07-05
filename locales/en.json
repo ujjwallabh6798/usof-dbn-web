@@ -15,40 +15,43 @@
     "screenReaderAccess": "Screen Reader Access",
     "nav": {
       "home": "Home",
-      "aboutDbn": "About DBN",
-      "schemesProjects": "Schemes & Projects",
-      "financialsAnalytics": "Financials & Analytics",
-      "resources": "Resources",
-      "initiatives": "Initiatives"
+      "ministry": "Ministry/Department",
+      "offerings": "Offerings",
+      "documents": "Documents",
+      "resources": "Media & Resources",
+      "connect": "Connect"
     },
-    "aboutDbnDropdown": {
+    "ministryDropdown": {
       "introduction": "Introduction",
       "knowYourMinister": "Know Your Minister",
-      "actRules": "Act & Rules",
       "whosWho": "Who's Who",
       "listOfAdministrators": "List of Administrators"
     },
-    "schemesDropdown": {
+    "offeringsDropdown": {
       "ongoingSchemes": "On Going Schemes",
-      "completedProjects": "Completed Projects"
-    },
-    "financialsDropdown": {
+      "completedProjects": "Completed Projects",
       "fundUtilised": "Fund Utilised",
       "fundDashboard": "Fund Dashboard"
     },
-    "resourcesDropdown": {
-      "parliamentQuestions": "Parliament Questions",
-      "faqs": "FAQs",
+    "documentsDropdown": {
+      "actRules": "Act & Rules",
       "rti": "RTI Info",
+      "parliamentQuestions": "Parliament Questions",
+      "faqs": "FAQs"
+    },
+    "resourcesDropdown": {
       "mediaGallery": "Media Gallery",
       "pressReleases": "Press Releases",
+       "tenders": "Tenders",
       "dbnMobileApp": "DBN Mobile App",
-      "requestFtth": "Request for FTTH"
-    },
-    "initiativesDropdown": {
       "ttdf": "TTDF",
-      "ekPedMaaKeNaam": "Ek Ped Maa Ke Naam",
-      "feedbackPortal": "Feedback Portal"
+      "ekPedMaaKeNaam": "Ek Ped Maa Ke Naam"
+
+    },
+    "connectDropdown": {
+      "feedbackPortal": "Feedback Portal",
+      "requestFtth": "Request for FTTH",
+      "contactUs": "Contact Us"
     }
   },
   "hero": {
@@ -62,11 +65,16 @@
     "viewDashboard": "View Dashboard"
   },
   "announcementTicker": {
-    "whatsNew": "WHAT'S NEW",
+    "whatsNew": "What's New",
     "announcements": [
-      "DBN portal updated with new features.",
-      "NBIP Phase-II scheme guidelines notified."
-    ]
+      "NBIP Phase-II scheme guidelines notified.",
+      "BharatNet connections cross 6.5 lakh Gram Panchayats.",
+      "DBN portal updated with new features."
+    ],
+    "newBadge": "New",
+    "viewAll": "View All",
+    "play": "Play",
+    "pause": "Pause"
   },
   "pmQuote": {
     "quote": "Across the entire ecosystem of mobile, telecommunications, electronics, and technology, wherever there are global challenges, India has the opportunity to provide solutions to the world.",
@@ -86,6 +94,177 @@
     },
     "readMore": "Read More About DBN"
   },
+  "introduction": {
+    "hero": {
+      "title": "Introduction",
+      "subtitle": "From Universal Service Obligation to Digital Bharat Nidhi — Building an inclusive digital future for all citizens of India.",
+      "breadcrumb": {
+        "home": "Home",
+        "ministry": "Ministry/Department",
+        "current": "Introduction"
+      }
+    },
+    "introduction": {
+      "eyebrow": "Introduction",
+      "title": "Building Universal Access for All",
+      "description": "Concept of 'Universal Service Obligation' was introduced by Rowland Hill in 1837 with his postal reforms. The postal reforms included uniform rates across the United Kingdoms (UK) and prepayment by sender via postage stamps. Universal Service was the key objective of the Universal Postal Union. By some accounts, Theodore Vail, the President of AT&T, first used the term 'Universal Service' in the company annual report in 1990. He described 'Universal Service' by writing that the telephone system should be universal, interdependent and intercommunicating, affording opportunity for any subscriber to any exchange to communicate with any other subscriber of any other exchange."
+    },
+    "evolutionTimeline": {
+      "eyebrow": "Evolution Timeline",
+      "title": "A Journey of Universal Connectivity",
+      "items": [
+        {
+          "year": "1837",
+          "title": "Universal Service concept",
+          "description": "Concept of 'Universal Service Obligation' introduced by Rowland Hill in 1837 with his postal reforms, including uniform postal rates across the UK and prepayment by sender via postage stamps."
+        },
+        {
+          "year": "1990",
+          "title": "AT&T Universal Service",
+          "description": "Theodore Vail, President of AT&T, first used the term 'Universal Service' in the company's annual report in 1990."
+        },
+        {
+          "year": "1999",
+          "title": "New Telecom Policy",
+          "description": "New Telecom Policy 1999 provided that resources for meeting the Universal Service Obligation (USO) would be raised through a 'Universal Access Levy' (UAL) — a percentage of revenue earned by operators under various licences."
+        },
+        {
+          "year": "01.04.2002",
+          "title": "Universal Service Support Policy",
+          "description": "The Universal Service Support Policy for provision of telecom facilities in rural and remote areas of the country came into effect from 01.04.2002."
+        },
+        {
+          "year": "12.2003",
+          "title": "USOF receives statutory status",
+          "description": "The Indian Telegraph (Amendment) Act, 2003, giving statutory status to the Universal Service Obligation Fund (USOF), was passed by Parliament in December 2003."
+        },
+        {
+          "year": "26.03.2004",
+          "title": "Administration Rules notified",
+          "description": "Rules for administration of the fund — the Indian Telegraph (Amendment) Rules, 2004 — were notified on 26.03.2004. As per the Indian Telegraph Act 1885 (as amended in 2003 and 2006), the fund is to be utilised exclusively for meeting the Universal Service Obligation."
+        },
+        {
+          "year": "29.12.2006",
+          "title": "Scope widened",
+          "description": "The Indian Telegraph (Amendment) Act, 2006, notified on 29.12.2006, repealed the term 'Basic', widening the scope of USOF to provide access to telegraph services — including mobile services, broadband connectivity and ICT infrastructure creation — in rural and remote areas."
+        },
+        {
+          "year": "24.12.2023",
+          "title": "Renamed Digital Bharat Nidhi",
+          "description": "Under the Telecommunications Act, 2023, and the Telecommunications (Administration of Digital Bharat Nidhi) Rules, 2024, USOF (originally established under the Indian Telegraph Act, 1885) was renamed 'Digital Bharat Nidhi' (DBN). The Act was passed by Parliament in December 2023 and received the assent of the President of India on December 24, 2023."
+        }
+      ]
+    },
+    "statutoryEvolution": {
+      "eyebrow": "Statutory Evolution",
+      "title": "Legal Framework for Universal Access",
+      "items": [
+        {
+          "title": "New Telecom Policy, 1999",
+          "description": "Provided that resources for meeting the Universal Service Obligation (USO) would be raised through a 'Universal Access Levy' (UAL) — a percentage of the revenue earned by operators under various licences."
+        },
+        {
+          "title": "Universal Service Support Policy",
+          "description": "Came into effect from 01.04.2002 for provision of telecom facilities in rural and remote areas of the country."
+        },
+        {
+          "title": "Indian Telegraph (Amendment) Act, 2003",
+          "description": "Gave statutory status to the Universal Service Obligation Fund (USOF); passed by Parliament in December 2003."
+        },
+        {
+          "title": "Indian Telegraph (Amendment) Rules, 2004",
+          "description": "Notified on 26.03.2004 for administration of the fund, as per the Indian Telegraph Act 1885 (as amended in 2003 and 2006) — the fund is to be utilised exclusively for meeting the Universal Service Obligation."
+        },
+        {
+          "title": "Indian Telegraph (Amendment) Act, 2006",
+          "description": "Notified on 29.12.2006, repealed the term 'Basic', widening scope to mobile services, broadband connectivity and ICT infrastructure creation."
+        },
+        {
+          "title": "Telecommunications Act, 2023",
+          "description": "Renamed USOF to Digital Bharat Nidhi (DBN); passed by Parliament in December 2023, received Presidential assent on 24.12.2023, with the Telecommunications (Administration of Digital Bharat Nidhi) Rules, 2024 providing the new regulatory framework."
+        }
+      ]
+    },
+    "administration": {
+      "eyebrow": "Administration",
+      "title": "Governance & Structure",
+      "items": [
+        {
+          "title": "Administrator, USO Fund",
+          "description": "The fund is headed by the Administrator, USO Fund, who is appointed by the Central Government for the administration of the fund."
+        },
+        {
+          "title": "Department of Telecommunications",
+          "description": "USOF / DBN is an attached office of the Department of Telecommunications (DoT)."
+        },
+        {
+          "title": "Ministry of Communications",
+          "description": "The fund functions under the Ministry of Communications, Government of India."
+        },
+        {
+          "title": "Government of India",
+          "description": "A dedicated fund of the Government of India, originally established under the Indian Telegraph Act, 1885."
+        }
+      ]
+    },
+    "keyTakeaways": {
+      "eyebrow": "Key Takeaways",
+      "title": "Key Insights",
+      "items": [
+        {
+          "title": "Universal Service Legacy",
+          "description": "Building on a 180-year-old concept of universal access to essential services"
+        },
+        {
+          "title": "Statutory Foundation",
+          "description": "Established by law with clear governance and administration structures"
+        },
+        {
+          "title": "Continuous Evolution",
+          "description": "Evolving from basic telecom to modern digital infrastructure"
+        },
+        {
+          "title": "Digital Bharat Focus",
+          "description": "Now dedicated to building a digitally inclusive India"
+        },
+        {
+          "title": "Rural Empowerment",
+          "description": "Special focus on connecting rural and remote areas"
+        },
+        {
+          "title": "Government Backing",
+          "description": "A Government of India initiative under Ministry of Communications"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Explore Digital Bharat Nidhi",
+      "subtitle": "Discover our schemes, explore the dashboard, and access valuable resources.",
+      "exploreSchemes": "Explore Schemes",
+      "viewDashboard": "View Dashboard",
+      "browseResources": "Browse Resources"
+    }
+  },
+
+  "ministers": {
+    "hero": {
+      "subtitle": "Profiles of our Union and State Ministers driving the leadership and digital empowerment vision across the Ministry of Communications."
+    },
+    "cabinet": {
+      "tag": "Union Cabinet Minister",
+      "name": "Shri Jyotiraditya M. Scindia",
+      "role": "Union Minister of Communications and Development of North Eastern Region",
+      "address": "1st Floor, Sanchar Bhawan, 20, Ashoka Road, New Delhi, Pin - 110001",
+      "email": "moc-office[at]gov[dot]in"
+    },
+    "state": {
+      "tag": "Union Minister of State",
+      "name": "Dr. Pemmasani Chandra Sekhar",
+      "role": "Minister of State for Ministry of Communications and Ministry of Rural Development",
+      "address": "1st Floor, Sanchar Bhawan, 20, Ashoka Road, New Delhi, Pin - 110001"
+    }
+  }
+,
   "keyOfferings": {
     "eyebrow": "SERVICES & INFORMATION",
     "title": "Key Offerings & What's New",

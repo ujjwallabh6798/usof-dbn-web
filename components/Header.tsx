@@ -6,18 +6,13 @@ import NextImage from "next/image";
 import { Menu, X, ChevronDown, Search, Eye, Volume2 } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "@/lib/i18n/i18n.context";
+import { useFontSize } from "@/lib/accessibility/FontSizeContext";
 
 const Image = NextImage as any;
 
-/*
- * ═══════════════════════════════════════════════════════════════════════════
- * Header.tsx — Digital Bharat Nidhi
- * Standard: GIGW 3.0 + DBIM Toolkit v3 + WCAG 2.1 AA
- * ═══════════════════════════════════════════════════════════════════════════
- */
-
 export default function Header() {
     const { locale, setLocale, t } = useLanguage();
+    const { fontScale, increaseFontSize, decreaseFontSize, resetFontSize } = useFontSize();
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
     const [openMobileDropdown, setOpenMobileDropdown] = useState<string | null>(null);
     const [hoveredDropdown, setHoveredDropdown] = useState<string | null>(null);
@@ -25,79 +20,82 @@ export default function Header() {
     const searchInputRef = useRef<HTMLInputElement>(null);
     const pathname = usePathname();
 
-    type NavItemKey = "home" | "aboutDbn" | "schemesProjects" | "financialsAnalytics" | "resources" | "initiatives";
+    type NavItemKey = "home" | "ministry" | "offerings" | "documents" | "resources" | "connect";
 
     const getNavItems = () => [
         { key: "home", name: t("header.nav.home"), href: "/" },
         {
-            key: "aboutDbn",
-            name: t("header.nav.aboutDbn"),
+            key: "ministry",
+            name: t("header.nav.ministry"),
             href: "/about",
             dropdown: true,
             items: [
-                { name: t("header.aboutDbnDropdown.introduction"), href: "/about/introduction" },
-                { name: t("header.aboutDbnDropdown.knowYourMinister"), href: "/about/minister" },
-                { name: t("header.aboutDbnDropdown.actRules"), href: "/about/act-rules" },
-                { name: t("header.aboutDbnDropdown.whosWho"), href: "/about/whos-who" },
-                { name: t("header.aboutDbnDropdown.listOfAdministrators"), href: "/about/administrator" },
+                { name: t("header.ministryDropdown.introduction"), href: "/about/introduction" },
+                { name: t("header.ministryDropdown.knowYourMinister"), href: "/about/minister" },
+                { name: t("header.ministryDropdown.whosWho"), href: "/about/whos-who" },
+                { name: t("header.ministryDropdown.listOfAdministrators"), href: "/about/administrator" },
             ],
         },
         {
-            key: "schemesProjects",
-            name: t("header.nav.schemesProjects"),
+            key: "offerings",
+            name: t("header.nav.offerings"),
             href: "/schemes",
             dropdown: true,
             items: [
-                { name: t("header.schemesDropdown.ongoingSchemes"), href: "/schemes/ongoing" },
-                { name: t("header.schemesDropdown.completedProjects"), href: "/schemes/completed" },
+                { name: t("header.offeringsDropdown.ongoingSchemes"), href: "/schemes/ongoing" },
+                { name: t("header.offeringsDropdown.completedProjects"), href: "/schemes/completed" },
+                { name: t("header.offeringsDropdown.fundUtilised"), href: "/financials/fund-utilised" },
+                { name: t("header.offeringsDropdown.fundDashboard"), href: "/dashboard" },
             ],
         },
         {
-            key: "financialsAnalytics",
-            name: t("header.nav.financialsAnalytics"),
-            href: "/financials",
+            key: "documents",
+            name: t("header.nav.documents"),
+            href: "/documents",
             dropdown: true,
             items: [
-                { name: t("header.financialsDropdown.fundUtilised"), href: "/financials/fund-utilised" },
-                { name: t("header.financialsDropdown.fundDashboard"), href: "/dashboard" },
+                { name: t("header.documentsDropdown.actRules"), href: "/about/act-rules" },
+                { name: t("header.documentsDropdown.rti"), href: "/more/rti" },
+                { name: t("header.documentsDropdown.parliamentQuestions"), href: "/more/parliament-questions" },
+                { name: t("header.documentsDropdown.faqs"), href: "/more/faqs" },
             ],
         },
+        
+{
+    key: "resources",
+    name: t("header.nav.resources"),
+    href: "/resources",
+    dropdown: true,
+    items: [
+        { name: t("header.resourcesDropdown.mediaGallery"), href: "/more/gallery" },
+        { name: t("header.resourcesDropdown.pressReleases"), href: "/more/press-releases" },
+        { name: t("header.resourcesDropdown.dbnMobileApp"), href: "/more/dbn-mobile-application" },
         {
-            key: "resources",
-            name: t("header.nav.resources"),
-            href: "/resources",
-            dropdown: true,
-            items: [
-                { name: t("header.resourcesDropdown.parliamentQuestions"), href: "/more/parliament-questions" },
-                { name: t("header.resourcesDropdown.faqs"), href: "/more/faqs" },
-                { name: t("header.resourcesDropdown.rti"), href: "/more/rti" },
-                { name: t("header.resourcesDropdown.mediaGallery"), href: "/more/gallery" },
-                { name: t("header.resourcesDropdown.pressReleases"), href: "/more/press-releases" },
-                { name: t("header.resourcesDropdown.dbnMobileApp"), href: "/more/dbn-mobile-application" },
-                { name: t("header.resourcesDropdown.requestFtth"), href: "/more/request-for-ftth" },
-            ],
+            name: t("header.resourcesDropdown.ttdf"),
+            href: "https://ttdf.usof.gov.in/",
         },
+        { name: t("header.resourcesDropdown.ekPedMaaKeNaam"), href: "/more/ek-ped-maa-ke-naam" },
+        { name: t("header.resourcesDropdown.tenders"), href: "/more/tenders" },
+    ],
+},
         {
-            key: "initiatives",
-            name: t("header.nav.initiatives"),
-            href: "/initiatives",
+            key: "connect",
+            name: t("header.nav.connect"),
+            href: "/connect",
             dropdown: true,
             items: [
-                { name: t("header.initiativesDropdown.ttdf"), href: "/more/ttdf" },
-                { name: t("header.initiativesDropdown.ekPedMaaKeNaam"), href: "/more/ek-ped-maa-ke-naam" },
-                { name: t("header.initiativesDropdown.feedbackPortal"), href: "/more/feedback" },
+                { name: t("header.connectDropdown.feedbackPortal"), href: "/more/feedback" },
+                { name: t("header.connectDropdown.requestFtth"), href: "https://ruralftth.bsnl.in/BNet/" },
             ],
         },
     ];
 
-    /* Open search overlay and focus input */
     useEffect(() => {
         if (searchOpen && searchInputRef.current) {
             searchInputRef.current.focus();
         }
     }, [searchOpen]);
 
-    /* Close layout elements on Escape */
     useEffect(() => {
         const handleKey = (e: KeyboardEvent) => {
             if (e.key === "Escape") {
@@ -113,8 +111,28 @@ export default function Header() {
     const toggleMobileDropdown = (name: string) =>
         setOpenMobileDropdown((prev) => (prev === name ? null : name));
 
-    const isActive = (href: string) =>
-        href === "/" ? pathname === "/" : pathname.startsWith(href);
+    // ============================================================
+    // ACTIVE STATE FUNCTIONS - PERFECTED
+    // ============================================================
+    
+    // For top-level nav items (Home, etc.)
+    const isActive = (href: string) => {
+        if (href === "/") return pathname === "/";
+        return pathname === href || pathname.startsWith(href + "/");
+    };
+
+    // For sub-items in dropdowns
+    const isSubItemActive = (href: string) => {
+        if (href.startsWith('http')) return false;
+        // Exact match OR path starts with href (for nested routes)
+        return pathname === href || pathname.startsWith(href + "/");
+    };
+
+    // Check if ANY sub-item in a dropdown is active
+    const isDropdownActive = (item: any) => {
+        if (!item.dropdown || !item.items) return false;
+        return item.items.some((sub: any) => isSubItemActive(sub.href));
+    };
 
     const toggleLanguage = () => {
         setLocale(locale === "en" ? "hi" : "en");
@@ -135,7 +153,6 @@ export default function Header() {
                     style={{ minHeight: "36px" }}
                 >
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex items-center justify-between gap-3">
-                        {/* LEFT — National identity text */}
                         <div className="flex items-center gap-2 text-[12px] font-semibold tracking-wide">
                             <span className="font-semibold">
                                 {locale === "hi" ? "भारत सरकार" : "Government of India"}
@@ -146,7 +163,6 @@ export default function Header() {
                             </span>
                         </div>
 
-                        {/* RIGHT — Accessibility & language controls */}
                         <div
                             className="hidden md:flex items-center gap-2 text-[11px]"
                             role="group"
@@ -166,21 +182,23 @@ export default function Header() {
 
                             <span className="opacity-30 select-none" aria-hidden="true">|</span>
 
-                            {/* Font-size controls */}
                             <div
                                 className="flex items-center gap-px"
                                 role="group"
                                 aria-label="Text size controls"
                             >
                                 <button
+                                    onClick={decreaseFontSize}
+                                    disabled={fontScale <= 0.9}
                                     className="px-1.5 py-0.5 rounded text-[11px] font-bold leading-none
-                                     hover:bg-blue-800 transition
+                                     hover:bg-blue-800 transition disabled:opacity-50 disabled:cursor-not-allowed
                                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]"
                                     aria-label="Decrease text size"
                                 >
                                     A-
                                 </button>
                                 <button
+                                    onClick={resetFontSize}
                                     className="px-1.5 py-0.5 text-[11px] font-bold leading-none border-x
                                      border-blue-600/60 hover:bg-blue-800 transition
                                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]"
@@ -189,8 +207,10 @@ export default function Header() {
                                     A
                                 </button>
                                 <button
+                                    onClick={increaseFontSize}
+                                    disabled={fontScale >= 1.2}
                                     className="px-1.5 py-0.5 rounded text-[11px] font-bold leading-none
-                                     hover:bg-blue-800 transition
+                                     hover:bg-blue-800 transition disabled:opacity-50 disabled:cursor-not-allowed
                                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]"
                                     aria-label="Increase text size"
                                 >
@@ -200,7 +220,6 @@ export default function Header() {
 
                             <span className="opacity-30 select-none" aria-hidden="true">|</span>
 
-                            {/* High contrast toggle */}
                             <button
                                 className="p-1 rounded hover:bg-blue-800 transition
                                    focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]"
@@ -212,7 +231,6 @@ export default function Header() {
 
                             <span className="opacity-30 select-none" aria-hidden="true">|</span>
 
-                            {/* Language switcher */}
                             <button
                                 onClick={toggleLanguage}
                                 className="px-1.5 py-0.5 rounded font-bold text-[12px] leading-none
@@ -230,7 +248,6 @@ export default function Header() {
                 {/* Tier 2 — Identity Bar */}
                 <div className="bg-white border-b border-gray-100">
                     <div className="max-w-7xl mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 h-24">
-                        {/* LEFT — Emblem + department hierarchy */}
                         <div className="flex items-center gap-4 min-w-0 flex-1">
                             <Link
                                 href="/"
@@ -249,7 +266,6 @@ export default function Header() {
                                 </div>
                             </Link>
 
-                            {/* Department typography */}
                             <div className="flex flex-col border-l border-gray-200 pl-4 justify-center min-w-0">
                                 <span
                                     className="text-[12px] font-medium tracking-wide leading-none"
@@ -276,7 +292,6 @@ export default function Header() {
                             </div>
                         </div>
 
-                        {/* RIGHT — Search + co-branding logos */}
                         <div className="hidden lg:flex items-center gap-5 flex-shrink-0">
                             <div className="relative">
                                 <label htmlFor="site-search" className="sr-only">
@@ -320,7 +335,6 @@ export default function Header() {
                             </div>
                         </div>
 
-                        {/* Mobile: Hamburger button */}
                         <button
                             onClick={() => setMobileMenuOpen((v) => !v)}
                             className="lg:hidden p-2 rounded-md transition hover:bg-gray-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]"
@@ -365,10 +379,12 @@ export default function Header() {
                                                     "text-blue-100 hover:text-white hover:bg-[#103F8A]",
                                                     "focus-visible:outline-none focus-visible:ring-2",
                                                     "focus-visible:ring-inset focus-visible:ring-[#FFC107]",
-                                                    isActive(item.href) ? "bg-[#0D3066] text-white" : "",
+                                                    (isActive(item.href) || isDropdownActive(item)) 
+                                                        ? "bg-[#0D3066] text-white" 
+                                                        : "",
                                                 ].join(" ")}
                                                 onFocus={() => setHoveredDropdown(item.key)}
-                                                onBlur={(e) => {
+                                                onBlur={(e: React.FocusEvent<HTMLButtonElement>) => {
                                                     if (!e.currentTarget.parentElement?.contains(e.relatedTarget as Node)) {
                                                         setHoveredDropdown(null);
                                                     }
@@ -383,7 +399,7 @@ export default function Header() {
                                                     ].join(" ")}
                                                     aria-hidden="true"
                                                 />
-                                                {isActive(item.href) && (
+                                                {(isActive(item.href) || isDropdownActive(item)) && (
                                                     <span
                                                         className="absolute bottom-0 left-0 w-full"
                                                         style={{ height: "3px", background: "var(--dbim-saffron)" }}
@@ -392,29 +408,48 @@ export default function Header() {
                                                 )}
                                             </button>
 
-                                            {/* Dropdown panel */}
                                             {hoveredDropdown === item.key && (
                                                 <div
                                                     role="menu"
                                                     aria-label={`${item.name} Submenu`}
                                                     className="absolute top-full left-0 w-60 bg-white shadow-xl border border-gray-200 py-1 z-50 rounded-b"
                                                 >
-                                                    {item.items?.map((sub) => (
-                                                        <Link
-                                                            key={sub.name}
-                                                            href={sub.href}
-                                                            role="menuitem"
-                                                            className="no-underline flex items-center w-full px-4 py-2.5 text-[13px] font-medium border-l-4 border-transparent transition-all duration-100 hover:text-[#18478F] hover:bg-[#EBF2FF] hover:border-[#18478F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FFC107]"
-                                                            style={{ color: "var(--dbim-text)" }}
-                                                            onBlur={(e) => {
-                                                                if (!e.currentTarget.parentElement?.parentElement?.contains(e.relatedTarget as Node)) {
-                                                                    setHoveredDropdown(null);
-                                                                }
-                                                            }}
-                                                        >
-                                                            {sub.name}
-                                                        </Link>
-                                                    ))}
+                                                    {item.items?.map((sub) => {
+                                                        const isActiveSub = isSubItemActive(sub.href);
+                                                        return (
+                                                            <Link
+                                                                key={sub.name}
+                                                                href={sub.href}
+                                                                role="menuitem"
+                                                                className={[
+                                                                    "no-underline flex items-center w-full px-4 py-2.5 text-[13px] font-medium",
+                                                                    "border-l-4 transition-all duration-100",
+                                                                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FFC107]",
+                                                                    isActiveSub
+                                                                        ? "border-[#18478F] bg-[#EBF2FF] text-[#18478F] font-semibold"
+                                                                        : "border-transparent hover:text-[#18478F] hover:bg-[#EBF2FF] hover:border-[#18478F]"
+                                                                ].join(" ")}
+                                                                style={{ 
+                                                                    color: isActiveSub 
+                                                                        ? "var(--dbim-blue-500)" 
+                                                                        : "var(--dbim-text)" 
+                                                                }}
+                                                                onBlur={(e: React.FocusEvent<HTMLAnchorElement>) => {
+                                                                    if (!e.currentTarget.parentElement?.parentElement?.contains(e.relatedTarget as Node)) {
+                                                                        setHoveredDropdown(null);
+                                                                    }
+                                                                }}
+                                                            >
+                                                                {sub.name}
+                                                                {isActiveSub && (
+                                                                    <span 
+                                                                        className="ml-auto w-2 h-2 rounded-full bg-[#18478F] flex-shrink-0" 
+                                                                        aria-hidden="true"
+                                                                    />
+                                                                )}
+                                                            </Link>
+                                                        );
+                                                    })}
                                                 </div>
                                             )}
                                         </div>
@@ -446,7 +481,6 @@ export default function Header() {
                                 )}
                             </div>
 
-                            {/* Last Updated */}
                             <p
                                 className="text-[11px] font-medium tracking-wide whitespace-nowrap"
                                 style={{ color: "rgba(193,214,255,0.85)" }}
@@ -469,7 +503,6 @@ export default function Header() {
                         className="lg:hidden bg-white border-t border-gray-100 shadow-2xl max-h-[calc(100vh-132px)] overflow-y-auto"
                     >
                         <div className="p-4 space-y-3">
-                            {/* Mobile search */}
                             <div className="relative">
                                 <label htmlFor="mobile-search" className="sr-only">
                                     {locale === "hi" ? "डीबीएन पोर्टल खोजें" : "Search DBN Portal"}
@@ -489,7 +522,6 @@ export default function Header() {
                                 />
                             </div>
 
-                            {/* Nav items */}
                             <div role="menu" className="space-y-0.5">
                                 {navItems.map((item) =>
                                     item.dropdown ? (
@@ -504,12 +536,12 @@ export default function Header() {
                                                     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
                                                     openMobileDropdown === item.key
                                                         ? "bg-[#EBF2FF] text-[#18478F]"
-                                                        : isActive(item.href)
+                                                        : (isActive(item.href) || isDropdownActive(item))
                                                             ? "text-[#18478F] bg-gray-50"
                                                             : "hover:bg-gray-50",
                                                 ].join(" ")}
                                                 style={
-                                                    openMobileDropdown === item.key || isActive(item.href)
+                                                    openMobileDropdown === item.key || isActive(item.href) || isDropdownActive(item)
                                                         ? {}
                                                         : { color: "var(--dbim-text)" }
                                                 }
@@ -530,22 +562,30 @@ export default function Header() {
                                                 <div
                                                     className="bg-gray-50 border-l-4 border-[#18478F] pl-2 py-1 my-0.5 space-y-0.5 rounded-r"
                                                 >
-                                                    {item.items?.map((sub) => (
-                                                        <Link
-                                                            key={sub.name}
-                                                            href={sub.href}
-                                                            role="menuitem"
-                                                            onClick={() => setMobileMenuOpen(false)}
-                                                            className={[
-                                                                "block px-4 py-2 text-[13px] font-medium rounded transition",
-                                                                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
-                                                                pathname === sub.href ? "text-[#18478F] font-semibold" : "hover:text-[#18478F]",
-                                                            ].join(" ")}
-                                                            style={pathname === sub.href ? {} : { color: "var(--dbim-grey-3)" }}
-                                                        >
-                                                            {sub.name}
-                                                        </Link>
-                                                    ))}
+                                                    {item.items?.map((sub) => {
+                                                        const isActiveSub = isSubItemActive(sub.href);
+                                                        return (
+                                                            <Link
+                                                                key={sub.name}
+                                                                href={sub.href}
+                                                                role="menuitem"
+                                                                onClick={() => setMobileMenuOpen(false)}
+                                                                className={[
+                                                                    "block px-4 py-2 text-[13px] font-medium rounded transition",
+                                                                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
+                                                                    isActiveSub 
+                                                                        ? "text-[#18478F] font-semibold bg-[#EBF2FF]" 
+                                                                        : "hover:text-[#18478F] hover:bg-gray-50",
+                                                                ].join(" ")}
+                                                                style={isActiveSub ? {} : { color: "var(--dbim-grey-3)" }}
+                                                            >
+                                                                {sub.name}
+                                                                {isActiveSub && (
+                                                                    <span className="ml-2 text-[#18478F]" aria-hidden="true">•</span>
+                                                                )}
+                                                            </Link>
+                                                        );
+                                                    })}
                                                 </div>
                                             )}
                                         </div>
@@ -568,7 +608,6 @@ export default function Header() {
                                 )}
                             </div>
 
-                            {/* Mobile accessibility controls */}
                             <div
                                 className="pt-3 border-t space-y-3 rounded-xl p-4"
                                 style={{
@@ -589,25 +628,53 @@ export default function Header() {
                                         role="group"
                                         aria-label="Text size"
                                     >
-                                        {["A-", "A", "A+"].map((label, i) => (
-                                            <button
-                                                key={label}
-                                                className={[
-                                                    "px-2 py-0.5 text-[12px] font-bold rounded transition",
-                                                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
-                                                    i === 1 ? "border-x" : "",
-                                                ].join(" ")}
-                                                style={{
-                                                    color: "var(--dbim-text)",
-                                                    borderColor: "var(--dbim-grey-1)",
-                                                }}
-                                                aria-label={
-                                                    i === 0 ? "Decrease text size" : i === 1 ? "Normal text size" : "Increase text size"
-                                                }
-                                            >
-                                                {label}
-                                            </button>
-                                        ))}
+                                        <button
+                                            onClick={decreaseFontSize}
+                                            disabled={fontScale <= 0.9}
+                                            className={[
+                                                "px-2 py-0.5 text-[12px] font-bold rounded transition",
+                                                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
+                                                "disabled:opacity-50 disabled:cursor-not-allowed"
+                                            ].join(" ")}
+                                            style={{
+                                                color: "var(--dbim-text)",
+                                                borderColor: "var(--dbim-grey-1)",
+                                            }}
+                                            aria-label="Decrease text size"
+                                        >
+                                            A-
+                                        </button>
+                                        <button
+                                            onClick={resetFontSize}
+                                            className={[
+                                                "px-2 py-0.5 text-[12px] font-bold rounded transition",
+                                                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
+                                                "border-x"
+                                            ].join(" ")}
+                                            style={{
+                                                color: "var(--dbim-text)",
+                                                borderColor: "var(--dbim-grey-1)",
+                                            }}
+                                            aria-label="Normal text size"
+                                        >
+                                            A
+                                        </button>
+                                        <button
+                                            onClick={increaseFontSize}
+                                            disabled={fontScale >= 1.2}
+                                            className={[
+                                                "px-2 py-0.5 text-[12px] font-bold rounded transition",
+                                                "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFC107]",
+                                                "disabled:opacity-50 disabled:cursor-not-allowed"
+                                            ].join(" ")}
+                                            style={{
+                                                color: "var(--dbim-text)",
+                                                borderColor: "var(--dbim-grey-1)",
+                                            }}
+                                            aria-label="Increase text size"
+                                        >
+                                            A+
+                                        </button>
                                     </div>
                                 </div>
 
@@ -633,7 +700,6 @@ export default function Header() {
                                 </div>
                             </div>
 
-                            {/* Mobile Last Updated */}
                             <p
                                 className="text-center text-[11px] pb-2"
                                 style={{ color: "var(--dbim-grey-2)" }}
